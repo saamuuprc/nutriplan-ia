@@ -9,10 +9,10 @@ Asistente nutricional inteligente, **100 % gratuito y sin suscripciones**. Aplic
 | Registro + cuestionario inicial | Obligatorio la primera vez; los datos se guardan en tu dispositivo |
 | Evaluación nutricional automática | Fórmula Mifflin-St Jeor: mantenimiento, déficit/superávit, macros, agua y ritmo hasta tu peso objetivo |
 | Diario de alimentación | 5 formas: buscador, recientes, favoritos, código de barras y foto con IA |
-| Buscador de alimentos | Base local en español + Open Food Facts (millones de productos, gratis) |
+| Buscador de alimentos | Base local de 170 alimentos en español + Open Food Facts (millones de productos, gratis) |
 | Escáner de códigos de barras | Cámara del móvil (Chrome Android) o entrada manual; datos de Open Food Facts |
 | Cámara inteligente 📸 | Reconoce platos y estima calorías con Google Gemini (clave gratuita) |
-| Plan IA diario y semanal | Motor local con +28 recetas que respeta alergias, vetos, dieta, tiempo y presupuesto; con clave de Gemini regenera recetas nuevas ilimitadas |
+| Plan IA diario y semanal | Motor local con 70 recetas (19 veganas, 43 sin gluten, 51 sin lactosa) que respeta alergias, vetos, dieta, tiempo y presupuesto; con clave de Gemini regenera recetas nuevas ilimitadas |
 | Generador de recetas | Modo «con lo que tengo en casa» y modo «para mi plan» |
 | Lista de la compra | Se crea sola desde el plan semanal, organizada en 8 categorías |
 | Seguimiento del progreso | Peso, medidas, fotos; gráfico de evolución y recálculo automático de calorías |
@@ -56,7 +56,7 @@ index.html            Página principal y navegación
 manifest.json         Configuración de la PWA (instalable)
 sw.js                 Service worker (funciona sin conexión)
 css/styles.css        Diseño (verdes, minimalista, móvil primero)
-js/data.js            Base de alimentos (75+) y recetas (28) en español
+js/data.js            Base de alimentos (170) y recetas (70) en español
 js/storage.js         Guardado local (perfil, diario, progreso…)
 js/calc.js            Motor nutricional y planificador
 js/ai.js              Open Food Facts + Google Gemini
